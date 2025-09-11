@@ -1,12 +1,11 @@
-name: Release
+name: publish
 
 on:
   push:
     branches:
       - main
 jobs:
-  version:
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+  publish:
     runs-on: ubuntu-latest
     permissions:
       contents: write
