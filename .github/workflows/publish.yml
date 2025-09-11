@@ -17,5 +17,3 @@ jobs:
       - name: Install dependencies
         run: pnpm install
       - run: pnpm publish --access public
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
